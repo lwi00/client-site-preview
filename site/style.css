@@ -1,0 +1,19 @@
+:root{--ink:#22201c;--cream:#faf6ef;--wine:#7b2d35;--line:#e6ddcf}
+*{box-sizing:border-box}body{margin:0;font:17px/1.6 Georgia,serif;color:var(--ink);background:var(--cream)}
+.banner{background:var(--ink);color:#fff;font:13px/1 system-ui,sans-serif;padding:10px 20px;text-align:center}
+.banner a{color:#ffd9a0}
+header{display:flex;justify-content:space-between;align-items:baseline;max-width:960px;margin:0 auto;padding:28px 20px}
+header .logo{font-size:26px;letter-spacing:.04em}nav a{margin-left:24px;color:var(--ink);text-decoration:none;font:15px system-ui,sans-serif}
+nav a.on{border-bottom:2px solid var(--wine)}
+main{max-width:960px;margin:0 auto;padding:0 20px 140px}
+.hero{padding:70px 0 50px;border-top:1px solid var(--line)}.hero h1{font-size:54px;line-height:1.1;margin:0 0 16px;font-weight:400}
+.hero p{max-width:520px;font-size:19px}.cta{display:inline-block;margin-top:18px;padding:13px 26px;background:var(--wine);color:#fff;text-decoration:none;font:15px system-ui,sans-serif;border-radius:2px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;border-top:1px solid var(--line);padding-top:36px}
+h2{font-weight:400;font-size:28px}h3{font-weight:400;font-size:20px;margin:0 0 6px;color:var(--wine)}
+.dish{display:flex;justify-content:space-between;border-bottom:1px dotted var(--line);padding:12px 0}.dish small{display:block;color:#6d665b;font-size:15px}
+.fb{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);padding:12px 20px;font:14px system-ui,sans-serif}
+.fb form{max-width:960px;margin:0 auto;display:flex;gap:10px}.fb input,.fb textarea{font:inherit;padding:9px;border:1px solid #cfc7b8;border-radius:4px}
+.fb input{width:150px}.fb textarea{flex:1;height:40px;resize:none}.fb button{font:inherit;padding:9px 18px;background:var(--ink);color:#fff;border:0;border-radius:4px;cursor:pointer}
+.fb .ok{color:#1c6b34;align-self:center}
+.item{background:#fff;border:1px solid var(--line);border-radius:6px;padding:14px 18px;margin:12px 0;font:15px/1.5 system-ui,sans-serif}.item small{color:#6d665b}
+@media(max-width:700px){.cols{grid-template-columns:1fr}.hero h1{font-size:38px}.fb form{flex-wrap:wrap}}

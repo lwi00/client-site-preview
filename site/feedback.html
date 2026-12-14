@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chez Margaux · Comments</title><link rel="stylesheet" href="style.css">
+<body><div class="banner">Preview of your new site · v2, December · <a href="index.html">Back to the site</a></div>
+<main><h2>Comments on the preview</h2><div id="list">Loading…</div></main>
+<script>
+fetch("api/comments").then((r) => r.json()).then((items) => {
+  const list = document.getElementById("list");
+  list.textContent = items.length ? "" : "No comment yet.";
+  for (const c of items) {
+    const el = document.createElement("div");
+    el.className = "item";
+    const head = document.createElement("small");
+    head.textContent = `${c.author} · ${c.page} · ${new Date(c.at).toLocaleString()}`;
+    const body = document.createElement("div");
+    body.textContent = c.body;
+    el.append(head, body);
+    list.append(el);
+  }
+});
+</script></body></html>
